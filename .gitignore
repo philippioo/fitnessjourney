@@ -1,0 +1,8 @@
+node_modules
+dist
+*.local
+*.tsbuildinfo
+# Eigene Gesundheitsdaten und Fotos gehören NIE ins Repo
+fitness-backup-*.json
+*.healthconnect.zip
+Health Connect*.zip
